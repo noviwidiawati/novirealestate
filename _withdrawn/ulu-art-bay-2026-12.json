@@ -1,0 +1,502 @@
+{
+  "reason": "Developer suspended Ulu Art Bay sales on 3 Dec 2026; restore when sales reopen",
+  "listings": [
+    {
+      "slug": "hillside-3-br-freehold-pool-villa-rooftop-uluwatu",
+      "ref": "NW-067",
+      "title": "Hillside 3 BR Freehold Pool Villa with Rooftop Terrace in Uluwatu",
+      "area": "Uluwatu",
+      "tenure": "Freehold",
+      "type": "Villa",
+      "status": "Under construction · completion Sept 2028",
+      "price": "IDR 12,582,500,000",
+      "price_usd": 719000,
+      "price_note": "Offers over",
+      "bed": 3,
+      "bath": 3.5,
+      "land": "197–318 m²",
+      "building": "216.5 m²",
+      "lease": "",
+      "badge": "Freehold",
+      "featured": false,
+      "summary": "A three-bedroom hillside pool villa in a gated art-led estate in the hills of Uluwatu, with a private pool, sunken lounge and rooftop terrace overlooking the forest.",
+      "description": "Set within a gated, master-planned estate in the Uluwatu hills, this three-bedroom, three-and-a-half-bathroom residence offers around 216.5 m² of living space on plots from approximately 197 to 318 m².\n\nFloor-to-ceiling glass opens the living, dining and kitchen areas onto a private pool and sunken lounge, framed by timber screens and tropical planting. Upstairs, a rooftop terrace looks out over the forest and hills. Bathrooms are finished as spa-style spaces with stone vanities and a sauna.\n\nEach villa is delivered fully furnished in one of three interior concepts: Minimal Modern, Mediterranean Luxe or Bohemian Artist, with custom furniture and curated art.\n\nResidents share estate amenities including a private entrance club with an art gallery, padel courts, a wellness club and yoga and pilates studios, with gated security and concierge.\n\nAvailability: 5 of 8 villas (1 reserved, 2 sold). Construction is at the foundations and earthworks stage, with completion targeted for September 2028.",
+      "highlights": [
+        "3 bedrooms, 3.5 bathrooms",
+        "Approx. 216.5 m² build on 197–318 m² plots",
+        "Freehold; confirm title type with your notary",
+        "Private pool, sunken lounge and rooftop terrace",
+        "Sauna and spa-style bathrooms",
+        "Fully furnished, choice of three interior concepts",
+        "Estate club with art gallery, padel courts, wellness club, yoga and pilates studios",
+        "Gated estate with concierge",
+        "5 of 8 villas available",
+        "Target completion: September 2028"
+      ],
+      "yield_note": "",
+      "photos": [
+        {
+          "image": "images/listing-uluwatu-3br-hillside-01.jpg",
+          "alt": "Hillside 3 BR freehold pool villa, Uluwatu, photo 1"
+        },
+        {
+          "image": "images/listing-uluwatu-3br-hillside-02.jpg",
+          "alt": "Hillside 3 BR freehold pool villa, Uluwatu, photo 2"
+        },
+        {
+          "image": "images/listing-uluwatu-3br-hillside-03.jpg",
+          "alt": "Hillside 3 BR freehold pool villa, Uluwatu, photo 3"
+        },
+        {
+          "image": "images/listing-uluwatu-3br-hillside-04.jpg",
+          "alt": "Hillside 3 BR freehold pool villa, Uluwatu, photo 4"
+        },
+        {
+          "image": "images/listing-uluwatu-3br-hillside-05.jpg",
+          "alt": "Hillside 3 BR freehold pool villa, Uluwatu, photo 5"
+        },
+        {
+          "image": "images/listing-uluwatu-3br-hillside-06.jpg",
+          "alt": "Hillside 3 BR freehold pool villa, Uluwatu, photo 6"
+        },
+        {
+          "image": "images/listing-uluwatu-3br-hillside-07.jpg",
+          "alt": "Hillside 3 BR freehold pool villa, Uluwatu, photo 7"
+        },
+        {
+          "image": "images/listing-uluwatu-3br-hillside-08.jpg",
+          "alt": "Hillside 3 BR freehold pool villa, Uluwatu, photo 8"
+        },
+        {
+          "image": "images/listing-uluwatu-3br-hillside-09.jpg",
+          "alt": "Hillside 3 BR freehold pool villa, Uluwatu, photo 9"
+        },
+        {
+          "image": "images/listing-uluwatu-3br-hillside-10.jpg",
+          "alt": "Hillside 3 BR freehold pool villa, Uluwatu, photo 10"
+        },
+        {
+          "image": "images/listing-uluwatu-3br-hillside-11.jpg",
+          "alt": "Hillside 3 BR freehold pool villa, Uluwatu, photo 11"
+        },
+        {
+          "image": "images/listing-uluwatu-3br-hillside-12.jpg",
+          "alt": "Hillside 3 BR freehold pool villa, Uluwatu, photo 12"
+        },
+        {
+          "image": "images/listing-uluwatu-3br-hillside-13.jpg",
+          "alt": "Hillside 3 BR freehold pool villa, Uluwatu, photo 13"
+        },
+        {
+          "image": "images/listing-uluwatu-3br-hillside-14.jpg",
+          "alt": "Hillside 3 BR freehold pool villa, Uluwatu, photo 14"
+        },
+        {
+          "image": "images/listing-uluwatu-3br-hillside-15.jpg",
+          "alt": "Hillside 3 BR freehold pool villa, Uluwatu, photo 15"
+        },
+        {
+          "image": "images/listing-uluwatu-3br-hillside-16.jpg",
+          "alt": "Hillside 3 BR freehold pool villa, Uluwatu, photo 16"
+        },
+        {
+          "image": "images/listing-uluwatu-3br-hillside-17.jpg",
+          "alt": "Hillside 3 BR freehold pool villa, Uluwatu, photo 17"
+        },
+        {
+          "image": "images/listing-uluwatu-3br-hillside-18.jpg",
+          "alt": "Hillside 3 BR freehold pool villa, Uluwatu, photo 18"
+        }
+      ],
+      "agency": ""
+    },
+    {
+      "slug": "4-br-freehold-pool-villa-rooftop-sunken-lounge-uluwatu",
+      "ref": "NW-066",
+      "title": "Hillside 4 BR Freehold Pool Villa with Rooftop and Sunken Lounge in Uluwatu",
+      "area": "Uluwatu",
+      "tenure": "Freehold",
+      "type": "Villa",
+      "status": "Under construction · completion Sept 2028",
+      "price": "IDR 21,857,500,000",
+      "price_usd": 1249000,
+      "price_note": "Offers over",
+      "bed": 4,
+      "bath": 4.5,
+      "land": "395–516 m²",
+      "building": "398.4 m²",
+      "lease": "",
+      "badge": "Rooftop & sunken lounge",
+      "featured": false,
+      "summary": "A four-bedroom freehold pool villa in a gated art-led estate in the Uluwatu hills, with a sunken lounge, private pool and rooftop terrace overlooking the forest.",
+      "description": "Set within a gated, master-planned estate in the Uluwatu hills, this four-bedroom, four-and-a-half-bathroom residence offers around 398 m² of living space on plots from approximately 395 to 516 m².\n\nThe living, dining and kitchen areas open onto a private pool and sunken lounge, with generous terraces and tropical landscaping. A rooftop terrace frames views over the forest and hills, and the bathrooms are finished as spa-style spaces with a sauna.\n\nEach villa is delivered fully furnished in one of three interior concepts: Minimal Modern, Mediterranean Luxe or Bohemian Artist, with custom furniture and curated art.\n\nResidents share estate amenities including a private entrance club with an art gallery, padel courts, a wellness club and yoga and pilates studios, with gated security and concierge.\n\nAvailability: 3 of 4 villas of this type (1 reserved). Construction is at the foundations and earthworks stage, with completion targeted for September 2028.",
+      "highlights": [
+        "4 bedrooms, 4.5 bathrooms",
+        "Approx. 398 m² build on 395–516 m² plots",
+        "Freehold; confirm title type with your notary",
+        "Private pool, sunken lounge and rooftop terrace",
+        "Sauna and spa-style bathrooms",
+        "Fully furnished, choice of three interior concepts",
+        "Estate club with art gallery, padel courts, wellness club, yoga and pilates studios",
+        "Gated estate with concierge",
+        "3 of 4 villas available",
+        "Target completion: September 2028"
+      ],
+      "yield_note": "",
+      "photos": [
+        {
+          "image": "images/listing-uluwatu-4br-hillside-01.jpg",
+          "alt": "Hillside 4 BR freehold pool villa, Uluwatu, photo 1"
+        },
+        {
+          "image": "images/listing-uluwatu-4br-hillside-02.jpg",
+          "alt": "Hillside 4 BR freehold pool villa, Uluwatu, photo 2"
+        },
+        {
+          "image": "images/listing-uluwatu-4br-hillside-03.jpg",
+          "alt": "Hillside 4 BR freehold pool villa, Uluwatu, photo 3"
+        },
+        {
+          "image": "images/listing-uluwatu-4br-hillside-04.jpg",
+          "alt": "Hillside 4 BR freehold pool villa, Uluwatu, photo 4"
+        },
+        {
+          "image": "images/listing-uluwatu-4br-hillside-05.jpg",
+          "alt": "Hillside 4 BR freehold pool villa, Uluwatu, photo 5"
+        },
+        {
+          "image": "images/listing-uluwatu-4br-hillside-06.jpg",
+          "alt": "Hillside 4 BR freehold pool villa, Uluwatu, photo 6"
+        },
+        {
+          "image": "images/listing-uluwatu-4br-hillside-07.jpg",
+          "alt": "Hillside 4 BR freehold pool villa, Uluwatu, photo 7"
+        },
+        {
+          "image": "images/listing-uluwatu-4br-hillside-08.jpg",
+          "alt": "Hillside 4 BR freehold pool villa, Uluwatu, photo 8"
+        },
+        {
+          "image": "images/listing-uluwatu-4br-hillside-09.jpg",
+          "alt": "Hillside 4 BR freehold pool villa, Uluwatu, photo 9"
+        },
+        {
+          "image": "images/listing-uluwatu-4br-hillside-10.jpg",
+          "alt": "Hillside 4 BR freehold pool villa, Uluwatu, photo 10"
+        },
+        {
+          "image": "images/listing-uluwatu-4br-hillside-11.jpg",
+          "alt": "Hillside 4 BR freehold pool villa, Uluwatu, photo 11"
+        },
+        {
+          "image": "images/listing-uluwatu-4br-hillside-12.jpg",
+          "alt": "Hillside 4 BR freehold pool villa, Uluwatu, photo 12"
+        },
+        {
+          "image": "images/listing-uluwatu-4br-hillside-13.jpg",
+          "alt": "Hillside 4 BR freehold pool villa, Uluwatu, photo 13"
+        },
+        {
+          "image": "images/listing-uluwatu-4br-hillside-14.jpg",
+          "alt": "Hillside 4 BR freehold pool villa, Uluwatu, photo 14"
+        },
+        {
+          "image": "images/listing-uluwatu-4br-hillside-15.jpg",
+          "alt": "Hillside 4 BR freehold pool villa, Uluwatu, photo 15"
+        },
+        {
+          "image": "images/listing-uluwatu-4br-hillside-16.jpg",
+          "alt": "Hillside 4 BR freehold pool villa, Uluwatu, photo 16"
+        },
+        {
+          "image": "images/listing-uluwatu-4br-hillside-17.jpg",
+          "alt": "Hillside 4 BR freehold pool villa, Uluwatu, photo 17"
+        },
+        {
+          "image": "images/listing-uluwatu-4br-hillside-18.jpg",
+          "alt": "Hillside 4 BR freehold pool villa, Uluwatu, photo 18"
+        },
+        {
+          "image": "images/listing-uluwatu-4br-hillside-19.jpg",
+          "alt": "Hillside 4 BR freehold pool villa, Uluwatu, photo 19"
+        },
+        {
+          "image": "images/listing-uluwatu-4br-hillside-20.jpg",
+          "alt": "Hillside 4 BR freehold pool villa, Uluwatu, photo 20"
+        },
+        {
+          "image": "images/listing-uluwatu-4br-hillside-21.jpg",
+          "alt": "Hillside 4 BR freehold pool villa, Uluwatu, photo 21"
+        },
+        {
+          "image": "images/listing-uluwatu-4br-hillside-22.jpg",
+          "alt": "Hillside 4 BR freehold pool villa, Uluwatu, photo 22"
+        },
+        {
+          "image": "images/listing-uluwatu-4br-hillside-23.jpg",
+          "alt": "Hillside 4 BR freehold pool villa, Uluwatu, photo 23"
+        },
+        {
+          "image": "images/listing-uluwatu-4br-hillside-24.jpg",
+          "alt": "Hillside 4 BR freehold pool villa, Uluwatu, photo 24"
+        },
+        {
+          "image": "images/listing-uluwatu-4br-hillside-25.jpg",
+          "alt": "Hillside 4 BR freehold pool villa, Uluwatu, photo 25"
+        },
+        {
+          "image": "images/listing-uluwatu-4br-hillside-26.jpg",
+          "alt": "Hillside 4 BR freehold pool villa, Uluwatu, photo 26"
+        },
+        {
+          "image": "images/listing-uluwatu-4br-hillside-27.jpg",
+          "alt": "Hillside 4 BR freehold pool villa, Uluwatu, photo 27"
+        }
+      ],
+      "agency": ""
+    },
+    {
+      "slug": "4-br-freehold-pool-villa-large-plot-rooftop-uluwatu",
+      "ref": "NW-065",
+      "title": "Hillside 4 BR Freehold Pool Villa on a Large Plot with Rooftop Terrace in Uluwatu",
+      "area": "Uluwatu",
+      "tenure": "Freehold",
+      "type": "Villa",
+      "status": "Under construction · completion Sept 2028",
+      "price": "IDR 23,607,500,000",
+      "price_usd": 1349000,
+      "price_note": "Offers over",
+      "bed": 4,
+      "bath": 4.5,
+      "land": "447–560 m²",
+      "building": "462.8 m²",
+      "lease": "",
+      "badge": "Largest 4 BR plot",
+      "featured": false,
+      "summary": "A four-bedroom freehold pool villa on one of the larger plots of a gated art-led estate in the Uluwatu hills, with a sunken lounge, private pool and rooftop terrace.",
+      "description": "Set within a gated, master-planned estate in the Uluwatu hills, this four-bedroom, four-and-a-half-bathroom residence offers around 463 m² of living space on plots from approximately 447 to 560 m², the most generous four-bedroom layout in the estate.\n\nThe living, dining and kitchen areas open onto a private pool and sunken lounge, with wide terraces and tropical landscaping. A rooftop terrace frames views over the forest and hills, and the bathrooms are finished as spa-style spaces with a sauna.\n\nEach villa is delivered fully furnished in one of three interior concepts: Minimal Modern, Mediterranean Luxe or Bohemian Artist, with custom furniture and curated art.\n\nResidents share estate amenities including a private entrance club with an art gallery, padel courts, a wellness club and yoga and pilates studios, with gated security and concierge.\n\nAvailability: 7 of 8 villas of this type (1 reserved). Construction is at the foundations and earthworks stage, with completion targeted for September 2028.",
+      "highlights": [
+        "4 bedrooms, 4.5 bathrooms",
+        "Approx. 463 m² build on 447–560 m² plots",
+        "Freehold; confirm title type with your notary",
+        "Private pool, sunken lounge and rooftop terrace",
+        "Sauna and spa-style bathrooms",
+        "Fully furnished, choice of three interior concepts",
+        "Estate club with art gallery, padel courts, wellness club, yoga and pilates studios",
+        "Gated estate with concierge",
+        "7 of 8 villas available",
+        "Target completion: September 2028"
+      ],
+      "yield_note": "",
+      "photos": [
+        {
+          "image": "images/listing-uluwatu-4br-large-plot-01.jpg",
+          "alt": "4 BR freehold pool villa on a large plot, Uluwatu, photo 1"
+        },
+        {
+          "image": "images/listing-uluwatu-4br-large-plot-02.jpg",
+          "alt": "4 BR freehold pool villa on a large plot, Uluwatu, photo 2"
+        },
+        {
+          "image": "images/listing-uluwatu-4br-large-plot-03.jpg",
+          "alt": "4 BR freehold pool villa on a large plot, Uluwatu, photo 3"
+        },
+        {
+          "image": "images/listing-uluwatu-4br-large-plot-04.jpg",
+          "alt": "4 BR freehold pool villa on a large plot, Uluwatu, photo 4"
+        },
+        {
+          "image": "images/listing-uluwatu-4br-large-plot-05.jpg",
+          "alt": "4 BR freehold pool villa on a large plot, Uluwatu, photo 5"
+        },
+        {
+          "image": "images/listing-uluwatu-4br-large-plot-06.jpg",
+          "alt": "4 BR freehold pool villa on a large plot, Uluwatu, photo 6"
+        },
+        {
+          "image": "images/listing-uluwatu-4br-large-plot-07.jpg",
+          "alt": "4 BR freehold pool villa on a large plot, Uluwatu, photo 7"
+        },
+        {
+          "image": "images/listing-uluwatu-4br-large-plot-08.jpg",
+          "alt": "4 BR freehold pool villa on a large plot, Uluwatu, photo 8"
+        },
+        {
+          "image": "images/listing-uluwatu-4br-large-plot-09.jpg",
+          "alt": "4 BR freehold pool villa on a large plot, Uluwatu, photo 9"
+        },
+        {
+          "image": "images/listing-uluwatu-4br-large-plot-10.jpg",
+          "alt": "4 BR freehold pool villa on a large plot, Uluwatu, photo 10"
+        },
+        {
+          "image": "images/listing-uluwatu-4br-large-plot-11.jpg",
+          "alt": "4 BR freehold pool villa on a large plot, Uluwatu, photo 11"
+        },
+        {
+          "image": "images/listing-uluwatu-4br-large-plot-12.jpg",
+          "alt": "4 BR freehold pool villa on a large plot, Uluwatu, photo 12"
+        },
+        {
+          "image": "images/listing-uluwatu-4br-large-plot-13.jpg",
+          "alt": "4 BR freehold pool villa on a large plot, Uluwatu, photo 13"
+        },
+        {
+          "image": "images/listing-uluwatu-4br-large-plot-14.jpg",
+          "alt": "4 BR freehold pool villa on a large plot, Uluwatu, photo 14"
+        },
+        {
+          "image": "images/listing-uluwatu-4br-large-plot-15.jpg",
+          "alt": "4 BR freehold pool villa on a large plot, Uluwatu, photo 15"
+        },
+        {
+          "image": "images/listing-uluwatu-4br-large-plot-16.jpg",
+          "alt": "4 BR freehold pool villa on a large plot, Uluwatu, photo 16"
+        },
+        {
+          "image": "images/listing-uluwatu-4br-large-plot-17.jpg",
+          "alt": "4 BR freehold pool villa on a large plot, Uluwatu, photo 17"
+        },
+        {
+          "image": "images/listing-uluwatu-4br-large-plot-18.jpg",
+          "alt": "4 BR freehold pool villa on a large plot, Uluwatu, photo 18"
+        },
+        {
+          "image": "images/listing-uluwatu-4br-large-plot-19.jpg",
+          "alt": "4 BR freehold pool villa on a large plot, Uluwatu, photo 19"
+        },
+        {
+          "image": "images/listing-uluwatu-4br-large-plot-20.jpg",
+          "alt": "4 BR freehold pool villa on a large plot, Uluwatu, photo 20"
+        },
+        {
+          "image": "images/listing-uluwatu-4br-large-plot-21.jpg",
+          "alt": "4 BR freehold pool villa on a large plot, Uluwatu, photo 21"
+        }
+      ],
+      "agency": ""
+    },
+    {
+      "photos": [
+        {
+          "image": "images/listing-558095-1.jpg",
+          "alt": "Luxury architectural villa, Uluwatu, photo 1"
+        },
+        {
+          "image": "images/listing-558095-2.jpg",
+          "alt": "Luxury architectural villa, Uluwatu, photo 2"
+        },
+        {
+          "image": "images/listing-558095-3.jpg",
+          "alt": "Luxury architectural villa, Uluwatu, photo 3"
+        },
+        {
+          "image": "images/images%204/listing-558095-4.jpg",
+          "alt": "Luxury 5–6 BR Architectural Villa with 123 m² Pool in Uluwatu, photo 4"
+        },
+        {
+          "image": "images/images%204/listing-558095-5.jpg",
+          "alt": "Luxury 5–6 BR Architectural Villa with 123 m² Pool in Uluwatu, photo 5"
+        },
+        {
+          "image": "images/images%204/listing-558095-6.jpg",
+          "alt": "Luxury 5–6 BR Architectural Villa with 123 m² Pool in Uluwatu, photo 6"
+        },
+        {
+          "image": "images/images%204/listing-558095-7.jpg",
+          "alt": "Luxury 5–6 BR Architectural Villa with 123 m² Pool in Uluwatu, photo 7"
+        },
+        {
+          "image": "images/images%204/listing-558095-8.jpg",
+          "alt": "Luxury 5–6 BR Architectural Villa with 123 m² Pool in Uluwatu, photo 8"
+        },
+        {
+          "image": "images/images%204/listing-558095-9.jpg",
+          "alt": "Luxury 5–6 BR Architectural Villa with 123 m² Pool in Uluwatu, photo 9"
+        },
+        {
+          "image": "images/images%204/listing-558095-10.jpg",
+          "alt": "Luxury 5–6 BR Architectural Villa with 123 m² Pool in Uluwatu, photo 10"
+        },
+        {
+          "image": "images/images%204/listing-558095-11.jpg",
+          "alt": "Luxury 5–6 BR Architectural Villa with 123 m² Pool in Uluwatu, photo 11"
+        },
+        {
+          "image": "images/images%204/listing-558095-12.jpg",
+          "alt": "Luxury 5–6 BR Architectural Villa with 123 m² Pool in Uluwatu, photo 12"
+        },
+        {
+          "image": "images/images%204/listing-558095-13.jpg",
+          "alt": "Luxury 5–6 BR Architectural Villa with 123 m² Pool in Uluwatu, photo 13"
+        },
+        {
+          "image": "images/images%204/listing-558095-14.jpg",
+          "alt": "Luxury 5–6 BR Architectural Villa with 123 m² Pool in Uluwatu, photo 14"
+        },
+        {
+          "image": "images/images%204/listing-558095-15.jpg",
+          "alt": "Luxury 5–6 BR Architectural Villa with 123 m² Pool in Uluwatu, photo 15"
+        },
+        {
+          "image": "images/images%204/listing-558095-16.jpg",
+          "alt": "Luxury 5–6 BR Architectural Villa with 123 m² Pool in Uluwatu, photo 16"
+        },
+        {
+          "image": "images/images%204/listing-558095-17.jpg",
+          "alt": "Luxury 5–6 BR Architectural Villa with 123 m² Pool in Uluwatu, photo 17"
+        },
+        {
+          "image": "images/images%204/listing-558095-18.jpg",
+          "alt": "Luxury 5–6 BR Architectural Villa with 123 m² Pool in Uluwatu, photo 18"
+        },
+        {
+          "image": "images/images%204/listing-558095-19.jpg",
+          "alt": "Luxury 5–6 BR Architectural Villa with 123 m² Pool in Uluwatu, photo 19"
+        },
+        {
+          "image": "images/images%204/listing-558095-20.jpg",
+          "alt": "Luxury 5–6 BR Architectural Villa with 123 m² Pool in Uluwatu, photo 20"
+        },
+        {
+          "image": "images/images%204/listing-558095-21.jpg",
+          "alt": "Luxury 5–6 BR Architectural Villa with 123 m² Pool in Uluwatu, photo 21"
+        },
+        {
+          "image": "images/images%204/listing-558095-22.jpg",
+          "alt": "Luxury 5–6 BR Architectural Villa with 123 m² Pool in Uluwatu, photo 22"
+        }
+      ],
+      "bed": 5,
+      "badge": "Architect-designed",
+      "yield_note": "Developer projects 7–9% net rental yield at 60–80% occupancy. This is the developer's estimate, not a guaranteed return.",
+      "agency": "Ray White Canggu",
+      "summary": "A three-level contemporary Mediterranean estate in the limestone hills of Uluwatu, with a 123 m² pool and rooftop wellness lounge.",
+      "price_note": "Offers over",
+      "price": "IDR 44,690,000,000",
+      "tenure": "Freehold (HGB)",
+      "land": "1,072 m²",
+      "slug": "villa-adonis-uluwatu",
+      "ref": "NW-059",
+      "area": "Uluwatu",
+      "featured": true,
+      "price_usd": 2499000,
+      "status": "Under construction · completion Sept 2028",
+      "bath": 6,
+      "building": "1,049 m²",
+      "title": "Luxury 5–6 BR Architectural Villa with 123 m² Pool in Uluwatu",
+      "lease": "",
+      "type": "Villa",
+      "description": "Set within a boutique estate of 21 villas, the villa brings together contemporary Mediterranean architecture, tropical landscaping and art-led interiors.\n\nThe residence offers five en-suite bedrooms with the option of a sixth bedroom, home office or studio, dual master suites, a media room and a gallery hall. Floor-to-ceiling openings connect the open-plan living, kitchen and dining areas to the pool, a sunken lounge and a BBQ deck. A private rooftop lounge with jacuzzi completes the home.\n\nBuyers can choose from three interior concepts: Minimal Modern, Mediterranean Luxe or Bohemian Artist.",
+      "highlights": [
+        "5 en-suite bedrooms, optional 6th",
+        "6.5 bathrooms",
+        "Approx. 1,072 m² land, 1,049 m² build (brochure)",
+        "123 m² private pool and sunken lounge",
+        "Rooftop wellness lounge with jacuzzi",
+        "Smart-home features, gated security, concierge and management",
+        "Ownership stated as HGB; confirm title with your notary"
+      ]
+    }
+  ]
+}
